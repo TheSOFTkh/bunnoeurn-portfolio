@@ -1,7 +1,27 @@
+# Dependencies
 node_modules/
+
+# Build output
 dist/
-.DS_Store
+dist-ssr/
+
+# Environment variables
 .env
 .env.*
 !.env.example
-.README copy.md
+
+# Personal documentation
+README copy.md
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# IDE settings
+.idea/
+.vscode/
+
+# Local files
+*.local
